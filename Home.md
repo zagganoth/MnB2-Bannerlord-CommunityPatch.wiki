@@ -17,4 +17,7 @@ Since a lot of the current outstanding issues are broken perks, here's a bit of 
 2. Look under Mount and Blade II: Bannerlord/Modules/SandBox/ModuleData/Languages/std_TaleWorlds_CampaignSystem.xml for the id of the perk you want to fix (eg: "Agrarian" perk simply has text "Agrarian" with id "XNc2NIGL")
 3. Open up CommunityPatch.sln under Mount and Blade II: Bannerlord/Modules/CommunityPatch/src/CommunityPatch
     * Use your IDE of choice - Jetbrains Ride or Visual Studio are common good options
+4. Create a new class that implements interface IPatch.
+    * For perks the naming convention seems to be <SkillName><PerkName>Patch (so StewardAgrarian fixes the Agrarian perk for the Steward skill)
+5. You can find more examples of how perks are implemented by using a decompiler (such as JetBrains DotPeek) to look at how perks are implemented under Mount and Blade II: Bannerlord/Win64_Shipping_Client/TaleWorlds.CampaignSystem/DefaultPerks
  
